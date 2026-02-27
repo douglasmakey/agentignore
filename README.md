@@ -4,6 +4,10 @@
 
 It lets you keep local paths visible to you but hidden from specific AI agents (or all agents), using rules that live in `.agentignore` files across your project tree.
 
+## Why I built this
+
+In my workflow, I use different agents for internal analysis, proposal notes, and PoC features. I wanted a simple way to keep those contexts separated, so one agent does not accidentally read or mix another agent's working context.
+
 ## What it does
 
 - Recursively finds `.agentignore` files under the current working directory.
@@ -18,7 +22,17 @@ It lets you keep local paths visible to you but hidden from specific AI agents (
 - `Linux`: supported via `bubblewrap` (`bwrap`).
 - Other platforms: currently unsupported.
 
-## Install and build
+## Installation
+
+Download the binary from the [releases](https://github.com/douglasmakey/agentignore/releases) page and place it in a directory that’s included in your `$PATH`.
+
+Alternatively, on macOS or Linux with Homebrew installed, you can install it by running:
+
+```bash
+brew install douglasmakey/tap/agentignore
+```
+
+To build from source:
 
 ```bash
 cargo build --release
