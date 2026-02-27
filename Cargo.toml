@@ -1,0 +1,11 @@
+[package]
+name = "agentignore"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.60", features = ["derive"] }
+glob = "0.3.3"
+thiserror = "2.0.12"
+walkdir = "2.5.0"
+which = "8.0.0"

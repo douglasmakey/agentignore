@@ -1,0 +1,30 @@
+# .agentignore
+#
+# This file specifies intentionally untracked files that AI agents should ignore,
+# similar to .gitignore but with agent-specific rules.
+
+# ==========================================
+# 1. Applying Rules to Specific Agents
+# ==========================================
+# Syntax: @<agent_name> <file_or_directory_path>
+#
+# Use an agent name preceded by '@' and followed by a path to specify that
+# the path should be ignored ONLY by that specific agent.
+
+# Example: Hide codex-specific internal files from claude
+@claude .internals/codex/
+
+# Example: Hide claude-specific internal files from codex
+@codex .internals/claude/
+
+# ==========================================
+# 2. Global Ignore Rules
+# ==========================================
+# Syntax: <file_or_directory_path>
+#
+# If no agent name is specified, the rule applies globally to all agents.
+# All agents will ignore these paths.
+
+.privates/
+secrets.env
+*.key
